@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- iOS-style rounded square background -->
+  <rect width="512" height="512" rx="112" fill="#0a1420"/>
+
+  <!-- Water disc -->
+  <circle cx="256" cy="266" r="215" fill="#164e63" opacity="0.22"/>
+
+  <!-- Subtle water flow streaks (matches app aesthetic) -->
+  <g opacity="0.18" transform="translate(256, 266) rotate(-25)">
+    <line x1="-200" y1="-110" x2="200" y2="-110" stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="22 32"/>
+    <line x1="-200" y1="-40"  x2="200" y2="-40"  stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="16 26"/>
+    <line x1="-200" y1="30"   x2="200" y2="30"   stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="20 30"/>
+    <line x1="-200" y1="100"  x2="200" y2="100"  stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="14 24"/>
+  </g>
+
+  <!-- N indicator at top of compass -->
+  <text x="256" y="60" fill="#64748b" font-size="26" font-weight="600" text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">N</text>
+
+  <!-- Boat, tilted at 335° (NNW — matches Kevin's slip) -->
+  <g transform="translate(256, 266) rotate(-25)">
+    <!-- Hull silhouette -->
+    <path d="M 0,-140
+             Q -44,-100 -46,-56
+             L -46,102
+             Q -46,136 -24,144
+             L 24,144
+             Q 46,136 46,102
+             L 46,-56
+             Q 44,-100 0,-140 Z"
+          fill="#e6edf3"/>
+
+    <!-- Bow accent -->
+    <path d="M 0,-140
+             Q -24,-116 -26,-88
+             L 26,-88
+             Q 24,-116 0,-140 Z"
+          fill="#38bdf8"/>
+
+    <!-- Deck detail lines -->
+    <line x1="-30" y1="-38" x2="30" y2="-38" stroke="#334155" stroke-width="2.5" opacity="0.5"/>
+    <line x1="-34" y1="46"  x2="34" y2="46"  stroke="#334155" stroke-width="2.5" opacity="0.5"/>
+  </g>
+</svg>
